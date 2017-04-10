@@ -2,6 +2,7 @@ Welcome to the rblmonitor wiki!
 
 TODO:
 ### v0.0.6
+- Add domain check.
 - IPs page in user profile, basic django logic.
 - model and form for groups of IPs (with email for notifications of results).
 - view of user IPs page.
